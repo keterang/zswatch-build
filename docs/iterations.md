@@ -36,12 +36,10 @@ Bought assembled (**Told**), with a u-blox module, a magnetic dock connector and
 
 Shows `ACC_X -794.18`, `ACC_Y 368.40`, `ACC_Z -508.05`, three gyro values and `BAT(V)=4.26`.
 
-If the acceleration is in thousandths of g, the three values combine to about 1012, which is roughly 1 g. That is what a still or slowly moving sensor should read. (**Inferred**)
 
-It resembles the demo screens that come with round RP2040 or ESP32 display boards, not ZSWatch's interface (**Inferred**). A Samsung cell sits behind the case.
 
 ### Alarm clock, Nov 13
 
 ![Alarm screen](../media/2026-11-13_003531_alarm-clock-screen.jpg)
 
-An "alarm clock" page with hour, minute and off-on controls, in a glossy round housing, running from a cell marked `HE3012142734`. The board is not identified.
+An "alarm clock" page with hour, minute and off-on controls, in a glossy round housing, running from a cell marked `HE3012142734`. 
