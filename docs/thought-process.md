@@ -41,9 +41,3 @@ A magnetic 5-pin connector was joined to a micro-USB breakout (**Photo**).
 
 A lit display was placed in a print before all the supports were cleaned out (**Photo**). That checks the window size early (**Inferred**).
 
-## Still to write in my own words
-
-- What did I want this watch to do that bought ones do not?
-- What made me drop each earlier iteration?
-- How did I find ZSWatch?
-- What is blocking the final assembly?
