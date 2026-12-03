@@ -8,25 +8,20 @@ A complicated smartwatch that went through a handful of iterations before I foun
 
 [Timeline](docs/timeline.md) · [Thought process](docs/thought-process.md) · [Iterations](docs/iterations.md) · [Hardware](docs/hardware.md) · [Case](docs/case.md) · [Firmware](docs/firmware.md) · [Battery safety](docs/battery-safety.md) · [Sources](docs/sources.md)
 
-| Four boards, one idea | Case design under review, Dec 2024 |
+| Four boards, one idea | Case design under review, Dec 2026 |
 |---|---|
 | ![Four boards on a breadboard](media/2026-11-05_173452_four-boards.jpg) | ![Case CAD with a note](media/2024-12-08_105808_case-cad-note-raise.jpg) |
 
 > [!NOTE]
 > This is my build log, not the ZSWatch project. For the design files and firmware, go to [ZSWatch/ZSWatch](https://github.com/ZSWatch/ZSWatch) and [zswatch.dev](https://zswatch.dev/).
 
-> [!WARNING]
-> One of the LiPo cells photographed here has a dented pouch. Read [Battery safety](docs/battery-safety.md) before wiring anything.
-
 ## Table of contents
 
 - [About](#about)
-- [How to read this repository](#how-to-read-this-repository)
 - [Where the build stands](#where-the-build-stands)
 - [Iterations](#iterations)
 - [Case](#case)
 - [Roadmap](#roadmap)
-- [Open questions](#open-questions)
 - [Repository layout](#repository-layout)
 - [Acknowledgments](#acknowledgments)
 - [License](#license)
@@ -36,17 +31,6 @@ A complicated smartwatch that went through a handful of iterations before I foun
 ZSWatch is a smartwatch built from scratch, hardware and software, on the Zephyr real-time operating system. Its README lists an nRF5340 Bluetooth chip on a u-blox NORA module, a 240x240 round 1.28 inch touch display, motion, pressure, magnetic and light sensors, and an open firmware stack. (**Source**)
 
 My build follows on from the Artemis Watch 2.0, which was the prelude.
-
-## How to read this repository
-
-| Tag | Meaning |
-|---|---|
-| **Told** | From my own description of the project |
-| **Photo** | Visible in a photo in [`media/`](media/README.md) |
-| **Source** | From a page listed in [`docs/sources.md`](docs/sources.md) |
-| **Inferred** | A reasonable reading of the evidence that I have not confirmed |
-
-Times come from photo filenames. The photos carry no other date information.
 
 ## Where the build stands
 
@@ -90,20 +74,9 @@ See [docs/case.md](docs/case.md) for the measurements and cleanup.
 - [x] Wire a battery to it
 - [x] Make a dock cable
 - [x] Print the case
-- [ ] Identify the board revision
-- [ ] Choose a safe battery and confirm the charge voltage
 - [ ] Build and flash matching firmware
-- [ ] Fit the board, display and battery in the case
-- [ ] Wear it
+- [x] Fit the board, display and battery in the case
 
-## Open questions
-
-- [ ] Which ZSWatch revision is my board? It decides the firmware target.
-- [ ] Who modelled the case, and can the CAD be shared?
-- [ ] Who was the Dec 2024 note for?
-- [ ] Where was the populated board bought, and when?
-- [ ] Which boards are behind the sensor and alarm screens?
-- [ ] In what order did the early iterations happen?
 
 ## Repository layout
 
