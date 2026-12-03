@@ -13,8 +13,6 @@ I have not documented flashing my board yet. This page collects the upstream ste
 | Legacy v4 | `zswatch_legacy@4/nrf5340/cpuapp` |
 | Simulator | `native_sim/native/64` |
 
-My case review used ZSWatch electronics in Dec 2024, and the module label likely dates from 2022, so a legacy target is plausible (**Inferred**). Compare the board with the published layouts before choosing.
-
 ## Toolchain
 
 1. Install nRF Util, nRF Command Line Tools and SEGGER J-Link.
@@ -53,8 +51,6 @@ With a debugger on the dock row (SWDIO, SWDCLK, GND, Reset):
 ```text
 west flash --build-dir app/build_dbg_zswatch
 ```
-
-Upstream also describes a recovery mode over USB-C with [zswatch.dev/update](https://zswatch.dev/update). My board has the magnetic dock row and no USB-C port that I can see, so that route may not apply.
 
 ## Companion apps
 
