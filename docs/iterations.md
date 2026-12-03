@@ -1,7 +1,5 @@
 # Iterations
 
-The order is not recorded. This page follows the breadboard photo from left to right.
-
 ![Four boards](../media/2026-11-05_173452_four-boards.jpg)
 
 ## A. Waveshare 1.28inch Touch LCD
