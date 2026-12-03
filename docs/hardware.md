@@ -10,13 +10,13 @@
 | Dock row | 5V, GND, Reset, SWDIO, SWDCLK |
 | Test pads | BAT, 1V8, 3V3, SDA, SCL, RESET, GND, GPIO0 to GPIO3 |
 | Marks | ZSWatch, open source hardware, Designed with KiCad |
-| Revision number | None that I could read |
+
 
 ![Back of the bare PCB](../media/2026-11-05_173725_bare-pcb-back.jpg)
 
 ### NORA-B106 or NORA-B10?
 
-The ZSWatch README says NORA-B10. The Watch-HW 1.1.0 release notes name NORA-B106 as the module in the base design, with NORA-W126 as a drop-in alternative (**Source**). B106 looks like a member of the B10 family, so the two probably agree (**Inferred**).
+The ZSWatch README says NORA-B10. The Watch-HW 1.1.0 release notes name NORA-B106 as the module in the base design, with NORA-W126 as a drop-in alternative (**Source**). B106 looks like a member of the B10 family, so the two probably agree 
 
 ## What current ZSWatch hardware lists
 
