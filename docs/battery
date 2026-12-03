@@ -1,0 +1,12 @@
+# Battery safety
+
+| Cell | Label | Concern |
+|---|---|---|
+| Small pouch | 352727, 3.7 V, 0.85 Wh (reads as 230 mAh) | **Visible dents and creases** |
+| Samsung EB-BR800ABU | 3.85 V nominal, 4.4 V charge, 472 mAh, 1.81 Wh | Different charge voltage from standard cells |
+| Third cell | HE3012142734, 04-2031 | Capacity and voltage not visible |
+
+| Dented cell | Samsung cell |
+|---|---|
+| (../media/2026-11-05_174002_lipo-230mah-dented.jpg) | (../media/2026-11-05_174045_galaxy-battery-label.jpg) |
+
